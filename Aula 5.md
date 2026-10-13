@@ -35,7 +35,7 @@ nitreto de titanio e oxido de hafnio reduz tunelamento (tunelamento ta incluso n
 ![[Pasted image 20261013145418.png]]
 capacitor indo pro terra -> filtro passa baixa
 
-sputtering do oxido de hafting para ele deixar de ser policristalina
+sputtering do oxido de hafnio para ele deixar de ser policristalina
 
 pode chutar 10^22 de atomos por cm^3 na prova em qq pergunta
 
@@ -59,4 +59,35 @@ ativação eletrica o dopante tem que ta no lugar do silicio( sei la pra que ser
 pq difusao faz a mil graus? solubilidade solida
 
 ![[Pasted image 20261013163148.png]]
+
+
+![[Pasted image 20261013165016.png]]
+esse cmos nao tem duplo poço, e tem uns problemas que nao entendi
+
+![[Pasted image 20261013170248.png]]
+
+Trilhas de aluminio se coloca 0.5% de cobre pra parar a eletromigração
+
+E trilhas de cobre se coloca 0.5% de aluminio (nao entendi mt bem)
+
+o que é um planetario? Casca esferica para depositar aluminiio? 
+sputtering =  pulverizacao catodica (nome bizarro)
+
+PECVD quer dizer que foi enriquecido por plasma
+CVD é temperatura que quebra molecula
+
+Nitreto de titanio nao deixa cobre penetrar pra dentro do óxido (algo assim)
+
+![[Pasted image 20261013171448.png]]
+
+
+
+
+
+
+
+
+
+
+
 
