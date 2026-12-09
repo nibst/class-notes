@@ -126,9 +126,23 @@
               "icon": "lucide-file",
               "title": "Aula 2026.12.2"
             }
+          },
+          {
+            "id": "29d86253b6b77433",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "subnotes/Aula 2026.12.9 - Projeto Fisico.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Aula 2026.12.9 - Projeto Fisico"
+            }
           }
         ],
-        "currentTab": 8
+        "currentTab": 9
       }
     ],
     "direction": "vertical"
@@ -295,8 +309,22 @@
       "bases:Create new base": false
     }
   },
-  "active": "7873b6602a52373f",
+  "active": "29d86253b6b77433",
   "lastOpenFiles": [
+    "Aula 2026.12.9.md",
+    "file:C:/Users/nikolas/Downloads/trab-final-ula/README.md",
+    "subnotes/Aula 2026.12.9 - Projeto Fisico.md",
+    "images/pf10-slide-44.png",
+    "images/pf10-slide-41.png",
+    "images/pf10-slide-38.png",
+    "images/pf10-slide-30.png",
+    "images/pf10-slide-25.png",
+    "images/pf10-slide-21.png",
+    "images/pf10-slide-17.png",
+    "images/pf10-slide-11.png",
+    "Aula 2026.12.2.md",
+    "Pasted image 20261113171004.png",
+    "Pasted image 20261113165312.png",
     "Aula 2026.12.7.md",
     "Ferramentas de Desenvolvimento de Hardware (EDA).md",
     "run_first.sh.md",
@@ -310,31 +338,17 @@
     "Aula 2026.11.4.md",
     "subnotes/Aula 2026.11.30 - Projeto Fisico.md",
     "Aula 2026.11.30.md",
-    "Aula 2026.12.2.md",
     "Aula 2026.12.8.md",
     "subnotes/Aula 2026.12.8 - Logica Digital.md",
     "subnotes/Aula 2026.12.7 - Projeto Fisico.md",
     "subnotes/Aula 2026.12.2 - Projeto Fisico.md",
-    "images/Pasted image 20261119135211.png",
-    "images/pf08-slide-73.png",
-    "images/pf08-slide-67.png",
-    "images/pf08-slide-61.png",
-    "images/pf08-slide-57.png",
-    "images/pf08-slide-45.png",
-    "images/pf08-slide-32.png",
-    "images/pf08-slide-17.png",
     "subnotes/Aula 2026.12.1 - Verificacao.md",
     "subnotes/Aula 2026.12.1 - Logica Digital.md",
     "subnotes/Aula 2026.11.30 - Logica Digital.md",
     "subnotes",
-    "images/verificacao-2026-12-01-slide-15.png",
-    "images/verificacao-2026-12-01-slide-13.png",
     "file://wsl.localhost/Ubuntu/home/nikolas/lab06_somador_preparado/README.md",
     "figuras",
     "file:C:/Users/nikolas/Downloads/ferramentas(1)/README.md",
-    "file://wsl.localhost/Ubuntu/home/nikolas/kit_somador_genus/kit_somador_genus/README.md",
-    "file:C:/Users/nikolas/Downloads/ferramentas/README.md",
-    "Aula 7.md",
     "git_pass.txt~",
     "4913",
     "git_pass.txt",
